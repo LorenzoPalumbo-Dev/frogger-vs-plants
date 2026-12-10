@@ -1,0 +1,138 @@
+$
+{===================================================================================================================================================}
+!                                                                                                                                                   !
+!                            %      Rana      %                          Piante                             Coccodrilli                               !
+!                 =================================================================================================================                 !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                    La rana e' la protagonista del nostro gioco. Il suo obbiettivo, partendo dall'argine inferiore  del  fiume,                    !
+!                    e' quello di raggiungerne l'argine superiore. Qui dovra' conquistare una  tra  le  5  tane  disponibili  e,                    !
+!                    esplorandola, recuperare la pietra preziosa che la regina  delle  rane  ha  nascosto  in  essa.  Una  volta                    !
+!                    recuperate tutte, la rana potra' riportargliele e vincere la partita. Per raggiungere  il  suo  obbiettivo,                    !
+!                    la rana ha inizialmente a disposizione 5 vite ma, durante il  corso  della  partita  e  in  base  alla  sua                    !
+!                    diligenza, potra' guadagnarne delle altre. Per muovere la rana ci si puo' avvalere dei tasti  di  default o                    !
+!                    di quelli customizzati: di default sara' possibile spostarsi con le freccette o con WASD, sparare con Enter                    !
+!                    o con Spazio e mettere in pausa con Esc, con Q o con P. Come? La  rana  puo'  sparare?  Si',  avete  capito                    !
+!                    bene, la rana puo' sparare dei letali proiettili avvelenanti. Ma questo veleno  e'  speciale,  difatti  non                    !
+!                    danneggera' a prescindere il suo bersaglio ma, per prima cosa, cerchera' di purificarlo dal  male  e,  solo                    !
+!                    in caso non ci riuscisse, lo danneggera'. Insomma, se il suo bersaglio in fondo in fondo ha del  bene,  non                    !
+!                    ha di che preoccuparsi. Nonostante cio' i proiettili della rana hanno un nucleo  solido  al  loro  interno,                    !
+!                    dunque, come nei migliori film e giochi  d'azione, lo  scontro  con  un  altro  proiettile  comportera'  la                    !
+!                    distruzione di entrambi, ma sta' tranquillo, le schegge  risultanti  saranno  cosi'  piccole  da  risultare                    !
+!                    innocue. A complicare il compito della povera rana ci sono diversi fattori. Per prima cosa la regina  delle                    !
+!                    rane le ha imposto di conquistare ogni tana entro un tempo prestabilito di 75 secondi,  esaurito  il  quale                    !
+!                    la rana magica la riportera' all'argine inferiore del fiume, ma  non  finisce  qui.  Il  campo  in   cui si                    !
+!                    trovano le tane e' infatti un campo minato e, se la rana non fara'  attenzione a dove mette i piedi, queste                    !
+!                    mine esploderanno. Il fiume da attraversare e' infine un fiume contaminato da  scorie  radioattive  che, al                    !
+!                    minimo contatto, per la rana risulteranno letali. Per fortuna pero' la rana potra' contare su dei  preziosi                    !
+!                    alleati, oltre che su dei malvagi nemici.                                                                                      !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+[===================================================================================================================================================]
+$
+$
+{===================================================================================================================================================}
+!                                                                                                                                                   !
+!                                  Rana                           %     Piante     %                        Coccodrilli                               !
+!                 =================================================================================================================                 !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                    Le piante del nostro gioco sono una particolare specie di peashooter che, contrariamente al resto del  loro                    !
+!                    genere, hanno un'indole estremamente malvagia a causa di una  mutazione  genetica  dovuta  all'assorbimento                    !
+!                    delle scorie radioattive presenti nell'acqua di cui si nutrono. Esse, sempre a causa di  alcune  mutazioni,                    !
+!                    sono in grado di crescere e riprodursi in modo estremamente veloce nell'argine superiore del  fiume,  oltre                    !
+!                    che di sparare letali proiettili radioattivi. Crescere cosi'  velocemente,  fortunatamente  per  la  nostra                    !
+!                    rana, non permette pero' alle piante di sviluppare un gambo sano e forte. Percio' non preoccuparti, a causa                    !
+!                    del loro torcicollo, esse proveranno a colpirla solo sparando  dritto  di  fronte  a  se'  stesse.  Essendo                    !
+!                    malvagie, queste peashooter sono inoltre estremamente deboli al veleno della rana, dunque, se  colpite  dai                    !
+!                    suoi proiettili, verranno danneggiate. Attenzione pero' perche', pur di non dartela vinta,  poco  prima  di                    !
+!                    morire le piante tenteranno sempre di produrre e rilasciare nell'area  circostante  un  piccolo  seme  che,                    !
+!                    una volta raggiunto il terreno, causera' la nascita e, dopo non molto tempo, la crescita di un nuovo nemico                    !
+!                    Infine ricorda, le peashooter sono a loro volta molto radioattive: per la rana entrare a contatto con  loro                    !
+!                    potrebbe essere letale.                                                                                                        !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+[===================================================================================================================================================]
+$
+$
+{===================================================================================================================================================}
+!                                                                                                                                                   !
+!                                  Rana                                Piante                           %  Coccodrilli  %                             !
+!                 =================================================================================================================                 !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                    Il fiume che dovrai attraversare e' percorso da forti e piu' o meno  veloci  flussi  di  corrente.  Al loro                    !
+!                    interno si trovano dei misteriosi animali sconosciuti al resto del mondo e silenziosi, tanto silenziosi che                    !
+!                    le popolazioni del luogo hanno scritto una canzone in cui ammettono di ignorare il loro  verso.  Ti  starai                    !
+!                    chiedendo che animali siano, vero? Appena riuscirai a vederli capirai tutto: sono dei coccodrilli,  ma  non                    !
+!                    dei semplici coccodrilli, dei coccodrilli del Marocco asiatico americano. Questa specie possiede  un'indole                    !
+!                    buona e difatti, vedendo la rana in difficolta', i coccodrilli si offriranno  di  aiutarla  e  non  avranno                    !
+!                    problemi ad offrirle un passaggio attraverso il fiume sul proprio  dorso.  Sono  pero'  anche  molto  pigri                    !
+!                    dunque, per non faticare troppo, si limiteranno a galleggiare da una parte all'altra  dei  flussi  sospinti                    !
+!                    dalla corrente. Ma attenzione, l'acqua radioattiva non ha effetti negativi solo sulla rana e sulle  piante,                    !
+!                    nonostante siano molto piu' coriacei anche i coccodrilli sono a rischio. Alcuni di essi  infatti,  a  causa                    !
+!                    delle radiazioni impazziranno e, immischiandosi tra gli altri in preda alla  rabbia,  ti  tenderanno  delle                    !
+!                    trappole con l'obbiettivo di far affondare la rana  e  divorarla.  Fortunatamente  per  noi  pero',  questi                    !
+!                    coccodrilli saranno riconoscibili. I membri di questa specie infatti, quando in preda alla rabbia, assumono                    !
+!                    una colorazione rossa che influenza prima le macchie che hanno sul dorso e poi, oltre un certo picco, anche                    !
+!                    il resto della loro carnagione. Sfruttando questo fatto e ricordando l'effetto dei tuoi proiettili ricorda,                    !
+!                    anche tu puoi essere gentile e ripagare l'aiuto offerto dal resto dei coccodrilli.                                             !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+[===================================================================================================================================================]
+$
+$
+{===================================================================================================================================================}
+!                                                                                                                                                   !
+!                                                                 %     Credits     %                                                                 !
+!                 =================================================================================================================                 !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+!                    "Frogger vs Plants" e' una rivisitazione del classico gioco arcade "Frogger" di  Konami.  Esso  riprende  e                    !
+!                    modifica alcuni contenuti del gioco originale, quali l'obbiettivo del gioco e l'attraversamento del fiume e                    !
+!                    ne aggiunge di nuovi, quali la presenza delle  piante  peashooter.  La  nostra  versione  include  elementi                    !
+!                    uditivi e visivi provenienti e/o ispirati, oltre che da "Frogger" stesso,  anche  da  altri  videogiochi  e                    !
+!                    brand quali: "Everhood",  "Plants vs Zombies",  "Pokemon Nero e Bianco",  "Super Mario Bros",  "Super Mario                    !
+!                    World", e "Sword Art Online". Ringraziamo i proprietari dei diritti dei suddetti per la  partecipazione  al                    !
+!                    progetto.                                                                                                                      !
+!                                                                                                                                                   !
+!                    % Produzione e sviluppo %                                                                                                        !
+!                     Alberto Giacalone & Lorenzo Palumbo                                                                                           ! 
+!                                                                                                                                                   !
+!                    % Edizione %                                                                                                                     !
+!                     Dottor Livio Pompianu                                                                                                         !
+!                                                                                                                                                   !
+!                    % Proprieta' dei diritti %                                                                                                       !
+!                     Universita' degli studi di Cagliari                                                                                           !
+!                                                                                                                                                   !
+!                                                                                                                                                   !
+[===================================================================================================================================================]
+$

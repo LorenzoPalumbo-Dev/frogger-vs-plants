@@ -1,0 +1,4 @@
+*.o
+project.out
+.idea/
+sound_effect/*.wav
